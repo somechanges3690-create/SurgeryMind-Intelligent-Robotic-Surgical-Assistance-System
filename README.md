@@ -1,8 +1,8 @@
-🧠 Smart robotic object sorting systems.........
+🧠 Surgery mind – Intelligent Robotic Surgical Assistance System
 
 1. Project Overview
 
-SurgeryMind is a conceptual research and development project focused on exploring the integration of Robotics, Artificial Intelligence (AI), Computer Vision and Intelligent Automation in modern surgical environments.
+Surgery mind is a conceptual research and development project focused on exploring the integration of Robotics, Artificial Intelligence (AI), Computer Vision and Intelligent Automation in modern surgical environments.
 
 The project aims to investigate how intelligent robotic systems can support surgical teams through enhanced environmental awareness, real-time information processing, precision-oriented assistance and automated workflow coordination.
 
