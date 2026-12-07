@@ -1,4 +1,4 @@
-🧠 SurgeryMind – Intelligent Robotic Assistance for Surgical Environments
+🧠 Smart robotic object sorting systems.........
 
 1. Project Overview
 
